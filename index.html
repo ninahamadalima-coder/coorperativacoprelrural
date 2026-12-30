@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b35">
+  <meta name="description" content="Coprel Geração e Desenvolvimento: energia, geração renovável e soluções de conectividade para fortalecer comunidades e impulsionar o desenvolvimento regional.">
+  <meta name="robots" content="index, follow">
+  <title>Coprel Geração e Desenvolvimento | Energia que aproxima</title>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coprel Geração e Desenvolvimento">
+  <meta property="og:description" content="Energia, inovação e desenvolvimento para conectar pessoas e oportunidades.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1473341304170-971?auto=format&fit=crop&w=1200&q=85">
+
+  <!-- Bootstrap 5 + Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{--green:#073b35;--green2:#0c6656;--lime:#c7e86b;--ink:#172b28;--muted:#64736f;--cream:#f5f7f1;--line:#e3e9e2}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}
+    h1,h2,h3,h4,.navbar-brand{font-family:Manrope,sans-serif;letter-spacing:-.035em}
+    a{text-decoration:none}
+    .navbar{background:rgba(7,59,53,.96);backdrop-filter:blur(14px);transition:.3s}
+    .navbar.scrolled{box-shadow:0 8px 30px #001b1730}
+    .navbar-brand{font-weight:800;letter-spacing:-.06em;font-size:1.45rem;color:white}
+    .brand-mark{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--lime);color:var(--green);margin-right:8px}
+    .nav-link{color:#e8f1ed!important;font-weight:600;font-size:.93rem}
+    .nav-link:hover{color:var(--lime)!important}
+    .btn-lime{background:var(--lime);color:var(--green);font-weight:800;border:0;border-radius:50px;padding:13px 22px}
+    .btn-lime:hover{background:#d8f38c;color:var(--green);transform:translateY(-2px)}
+    .btn-outline-light{border-radius:50px;padding:12px 22px;font-weight:700}
+    .hero{min-height:690px;display:flex;align-items:center;position:relative;color:white;overflow:hidden;background:linear-gradient(90deg,rgba(3,35,31,.91) 0%,rgba(3,35,31,.72) 48%,rgba(3,35,31,.15) 100%),url('https://images.unsplash.com/photo-1473341304170-971?auto=format&fit=crop&w=2000&q=90') center/cover no-repeat}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:130px;background:linear-gradient(transparent,#fff)}
+    .hero-content{position:relative;z-index:1;padding:150px 0 145px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:800;color:var(--lime)}
+    .eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+    .hero h1{font-size:clamp(2.7rem,6vw,5.5rem);font-weight:800;line-height:1.04;max-width:850px;margin:22px 0}
+    .hero p{font-size:clamp(1.05rem,1.5vw,1.22rem);line-height:1.8;color:#e4eeea;max-width:650px}
+    .hero-stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:42px}
+    .hero-stat strong{display:block;font:800 1.05rem Manrope;color:var(--lime)}
+    .hero-stat span{font-size:.83rem;color:#e2ece8}
+    .section-pad{padding:105px 0}
+    .section-kicker{color:var(--green2);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem}
+    .section-title{font-size:clamp(2rem,4vw,3.45rem);font-weight:800;line-height:1.12;color:var(--green);margin:14px 0 20px}
+    .lead-copy{color:var(--muted);font-size:1.08rem;line-height:1.85}
+    .feature-card{height:100%;padding:32px;border:1px solid var(--line);border-radius:22px;background:white;transition:.35s;box-shadow:0 8px 30px #0a302008}
+    .feature-card:hover{transform:translateY(-8px);box-shadow:0 22px 50px #0a302018;border-color:#c7d9bd}
+    .icon-box{width:58px;height:58px;border-radius:18px;background:#edf5e2;color:var(--green2);display:grid;place-items:center;font-size:1.55rem;margin-bottom:23px}
+    .feature-card h3{font-size:1.25rem;font-weight:800;color:var(--green)}
+    .feature-card p{color:var(--muted);line-height:1.75;margin:0}
+    .about-band{background:var(--cream);position:relative;overflow:hidden}
+    .about-img{width:100%;height:520px;object-fit:cover;border-radius:28px;box-shadow:0 24px 60px #123d2c20}
+    .pill-note{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;background:#e8f2d9;border-radius:50px;color:var(--green);font-size:.85rem;font-weight:800}
+    .service-row{display:flex;gap:17px;padding:20px 0;border-bottom:1px solid var(--line)}
+    .service-row:last-child{border:0}
+    .service-row i{font-size:1.4rem;color:var(--green2)}
+    .service-row h4{font-size:1rem;font-weight:800;margin:0 0 5px}
+    .service-row p{margin:0;color:var(--muted);font-size:.93rem;line-height:1.6}
+    .impact{background:var(--green);color:white;position:relative;overflow:hidden}
+    .impact .section-title{color:white}
+    .impact .lead-copy{color:#c8d9d3}
+    .impact-number{font:800 clamp(2.4rem,5vw,4rem) Manrope;color:var(--lime);line-height:1}
+    .impact-label{color:#d5e4de;margin-top:10px}
+    .impact-box{padding:22px 0;border-bottom:1px solid #ffffff25}
+    .photo-card{position:relative;overflow:hidden;border-radius:22px;min-height:340px;color:white}
+    .photo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}
+    .photo-card:hover img{transform:scale(1.06)}
+    .photo-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#041f1bdc,transparent 75%)}
+    .photo-caption{position:absolute;z-index:1;bottom:25px;left:25px;right:25px}
+    .photo-caption h3{font-weight:800;font-size:1.35rem}
+    .faq-section{background:var(--cream)}
+    .accordion-item{border:1px solid var(--line)!important;border-radius:14px!important;margin-bottom:12px;overflow:hidden}
+    .accordion-button{font-weight:700;color:var(--green);padding:20px;background:white;box-shadow:none!important}
+    .accordion-button:not(.collapsed){background:#edf5e7;color:var(--green)}
+    .accordion-body{color:var(--muted);line-height:1.75;background:white}
+    .contact-panel{background:var(--green);color:white;border-radius:28px;padding:clamp(28px,5vw,55px);overflow:hidden;position:relative}
+    .contact-panel h2{font-weight:800;font-size:clamp(2rem,4vw,3.2rem)}
+    .contact-panel p{color:#d0e0d9;line-height:1.8}
+    .contact-link{color:white;display:flex;gap:12px;align-items:center;margin:13px 0}
+    .contact-link i{color:var(--lime);font-size:1.2rem}
+    footer{background:#052b27;color:#d5e2dc;padding:55px 0 25px}
+    footer a{color:#d5e2dc}footer a:hover{color:var(--lime)}
+    .footer-title{color:white;font-weight:800;margin-bottom:15px}
+    .footer-bottom{border-top:1px solid #ffffff22;margin-top:35px;padding-top:20px;font-size:.85rem;color:#a8bdb5}
+    .cookie-banner{position:fixed;z-index:1080;bottom:18px;left:18px;right:18px;max-width:760px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 15px 60px #001b1730;display:none}
+    .cookie-banner p{color:var(--muted);font-size:.9rem;margin:7px 0 14px}
+    .cookie-banner .btn{border-radius:50px;font-weight:700;padding:9px 16px}
+    .modal-content{border:0;border-radius:20px}
+    .modal-header{background:var(--green);color:white;border:0}
+    .modal-header .btn-close{filter:invert(1)}
+    .modal-body{line-height:1.75;color:#53635e}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:none}
+    .floating-wa{position:fixed;right:22px;bottom:22px;z-index:1050;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#20b96b;color:white;font-size:1.7rem;box-shadow:0 10px 25px #0003}
+    .floating-wa:hover{color:white;transform:translateY(-3px)}
+    @media(max-width:991px){.hero{min-height:620px}.hero-content{padding:130px 0 120px}.navbar-collapse{padding:15px 0}.about-img{height:380px}}
+    @media(max-width:575px){.section-pad{padding:75px 0}.hero{min-height:650px;background-position:58% center}.hero-stats{gap:18px}.hero-stat{min-width:40%}.cookie-banner{left:10px;right:10px;bottom:10px;padding:17px}.photo-card{min-height:290px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav" aria-label="Navegação principal">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#inicio"><span class="brand-mark"><i class="bi bi-lightning-charge-fill"></i></span>COPREL<span class="d-none d-sm-inline ms-2 fw-normal opacity-75">| Geração</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+        <li class="nav-item"><a class="nav-link" href="#sobre">A cooperativa</a></li>
+        <li class="nav-item"><a class="nav-link" href="#atuacao">Atuação</a></li>
+        <li class="nav-item"><a class="nav-link" href="#compromisso">Compromisso</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">Perguntas frequentes</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-lime btn-sm" href="#contato">Fale conosco <i class="bi bi-arrow-up-right ms-1"></i></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="container hero-content">
+    <span class="eyebrow">Energia que conecta o futuro</span>
+    <h1>Desenvolvimento que chega mais longe.</h1>
+    <p>Trabalhamos para aproximar pessoas, oportunidades e tecnologia. Com energia elétrica, geração renovável e soluções de telecomunicações, contribuímos para uma infraestrutura mais forte e para a qualidade de vida das comunidades, especialmente no meio rural.</p>
+    <div class="d-flex flex-wrap gap-3 mt-4">
+      <a class="btn btn-lime" href="#atuacao">Conheça nossa atuação <i class="bi bi-arrow-right ms-2"></i></a>
+      <a class="btn btn-outline-light" href="#contato">Entre em contato</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>Energia</strong><span>para mover o cotidiano</span></div>
+      <div class="hero-stat"><strong>Renovação</strong><span>com visão de futuro</span></div>
+      <div class="hero-stat"><strong>Conexão</strong><span>para aproximar comunidades</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="section-pad" id="sobre">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <span class="section-kicker">Quem somos</span>
+        <h2 class="section-title">Infraestrutura para transformar realidades.</h2>
+        <p class="lead-copy">A Coprel Geração e Desenvolvimento é uma cooperativa com atuação no setor de energia elétrica. Acreditamos que infraestrutura de qualidade é essencial para o crescimento das comunidades, para a atividade produtiva e para a construção de novas oportunidades.</p>
+        <p class="lead-copy">Nossa atuação está conectada a um propósito maior: apoiar o desenvolvimento regional com soluções responsáveis, eficientes e preparadas para as necessidades de hoje e de amanhã.</p>
+        <span class="pill-note"><i class="bi bi-people-fill"></i> Cooperativismo, desenvolvimento e proximidade</span>
+      </div>
+      <div class="col-lg-6 reveal">
+        <img class="about-img" loading="lazy" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1100&q=85" alt="Painéis solares em uma paisagem aberta">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad pt-0" id="atuacao">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 reveal" style="max-width:760px">
+      <span class="section-kicker">O que fazemos</span>
+      <h2 class="section-title">Soluções que fortalecem comunidades.</h2>
+      <p class="lead-copy">Uma infraestrutura integrada ajuda a impulsionar a produção, ampliar o acesso à informação e criar condições para um desenvolvimento mais equilibrado.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="feature-card">
+          <div class="icon-box"><i class="bi bi-lightning-charge"></i></div>
+          <h3>Energia elétrica</h3>
+          <p>A energia está presente em cada etapa da vida. Uma infraestrutura elétrica confiável contribui para o funcionamento de residências, propriedades rurais, comércios e atividades produtivas, levando mais segurança e possibilidades ao dia a dia.</p>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="feature-card">
+          <div class="icon-box"><i class="bi bi-sun"></i></div>
+          <h3>Geração de energia renovável</h3>
+          <p>Investir em fontes renováveis é olhar para o futuro. A geração de energia a partir de recursos naturais contribui para diversificar a matriz energética e estimular um modelo de desenvolvimento atento à eficiência e à responsabilidade ambiental.</p>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="feature-card">
+          <div class="icon-box"><i class="bi bi-wifi"></i></div>
+          <h3>Telecomunicações</h3>
+          <p>Conectividade aproxima pessoas e serviços. As telecomunicações ampliam o acesso à informação, facilitam a comunicação e criam novas oportunidades para famílias, empreendedores e produtores das comunidades rurais.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-band section-pad">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 order-lg-2 reveal">
+        <span class="section-kicker">Presença e propósito</span>
+        <h2 class="section-title">O campo também merece estar conectado ao futuro.</h2>
+        <p class="lead-copy">As comunidades rurais têm papel fundamental na economia e na vida do país. Por isso, ampliar o acesso à energia e à conectividade significa fortalecer pessoas, negócios, serviços e cadeias produtivas.</p>
+        <div class="service-row"><i class="bi bi-house-heart"></i><div><h4>Mais qualidade de vida</h4><p>Infraestrutura que apoia o cotidiano de famílias e comunidades.</p></div></div>
+        <div class="service-row"><i class="bi bi-graph-up-arrow"></i><div><h4>Mais oportunidades</h4><p>Condições para desenvolver atividades, empreender e produzir.</p></div></div>
+        <div class="service-row"><i class="bi bi-globe-americas"></i><div><h4>Olhar sustentável</h4><p>Desenvolvimento que considera eficiência, inovação e responsabilidade.</p></div></div>
+      </div>
+      <div class="col-lg-7 order-lg-1 reveal">
+        <img class="about-img" loading="lazy" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1300&q=85" alt="Paisagem rural verde com áreas de cultivo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad impact" id="compromisso">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <span class="eyebrow">Nosso compromisso</span>
+        <h2 class="section-title">Crescer junto com as comunidades.</h2>
+        <p class="lead-copy">O cooperativismo valoriza a participação, a colaboração e a construção de soluções de interesse coletivo. É com esse espírito que entendemos a infraestrutura: como uma base para aproximar pessoas e apoiar o desenvolvimento regional.</p>
+        <a href="#contato" class="btn btn-lime mt-3">Converse com nossa equipe <i class="bi bi-arrow-right ms-2"></i></a>
+      </div>
+      <div class="col-lg-5 offset-lg-1 reveal">
+        <div class="impact-box"><div class="impact-number"><i class="bi bi-lightning-charge"></i></div><div class="impact-label">Energia como base para o desenvolvimento.</div></div>
+        <div class="impact-box"><div class="impact-number"><i class="bi bi-recycle"></i></div><div class="impact-label">Inovação e atenção às fontes renováveis.</div></div>
+        <div class="impact-box"><div class="impact-number"><i class="bi bi-broadcast"></i></div><div class="impact-label">Conectividade para encurtar distâncias.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="section-kicker">Infraestrutura em perspectiva</span>
+      <h2 class="section-title">Energia, natureza e conexão.</h2>
+      <p class="lead-copy mx-auto" style="max-width:700px">Três dimensões que se complementam para apoiar um território mais conectado, produtivo e preparado para o futuro.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal"><div class="photo-card"><img loading="lazy" src="https://images.unsplash.com/photo-1473341304170-971?auto=format&fit=crop&w=900&q=85" alt="Linhas de transmissão de energia"><div class="photo-caption"><h3>Energia que movimenta</h3><p class="mb-0">Infraestrutura essencial para a vida e a produção.</p></div></div></div>
+      <div class="col-md-4 reveal"><div class="photo-card"><img loading="lazy" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=85" alt="Usina de painéis solares"><div class="photo-caption"><h3>Renováveis para o amanhã</h3><p class="mb-0">Aproveitamento responsável dos recursos naturais.</p></div></div></div>
+      <div class="col-md-4 reveal"><div class="photo-card"><img loading="lazy" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Pessoa utilizando tecnologia conectada"><div class="photo-caption"><h3>Conexão que aproxima</h3><p class="mb-0">Tecnologia e informação em todos os territórios.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section section-pad" id="faq">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 reveal">
+        <span class="section-kicker">Central de informações</span>
+        <h2 class="section-title">Perguntas frequentes.</h2>
+        <p class="lead-copy">Reunimos respostas para dúvidas institucionais e informações cadastrais. Para solicitações específicas, fale diretamente com a cooperativa.</p>
+      </div>
+      <div class="col-lg-8 reveal">
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true">De quem é o CNPJ 08.323.274/0002-04?</button></h3><div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Conforme os dados cadastrais fornecidos para este site, o CNPJ 08.323.274/0002-04 pertence à Coprel Cooperativa de Geração de Energia e Desenvolvimento, nome fantasia Coprel Geração e Desenvolvimento.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Qual é a razão social da empresa?</button></h3><div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">A razão social informada é Coprel Cooperativa de Geração de Energia e Desenvolvimento.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Quais atividades econômicas estão registradas?</button></h3><div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Segundo as informações fornecidas, a atividade principal é geração de energia elétrica (CNAE 35.11-5-01). Também foi informada atividade secundária de comércio atacadista de energia elétrica. Para confirmação de todos os CNAEs e eventuais atualizações, consulte o comprovante oficial de inscrição e situação cadastral da Receita Federal.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Onde fica localizada a unidade de Lagoa Vermelha?</button></h3><div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">O endereço informado é Fazenda Fazenda do Posto, s/n, bairro Fazenda do Posto, CEP 95300-000, município de Lagoa Vermelha, Rio Grande do Sul.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5">Qual é o telefone da Coprel Geração e Desenvolvimento?</button></h3><div id="q5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Os telefones informados são (54) 3324-5800, (54) 3324-9326 e (54) 3324-5819. Recomendamos confirmar os canais e horários de atendimento antes de se deslocar até a unidade.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q6">Como posso entrar em contato?</button></h3><div id="q6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Você pode entrar em contato pelos telefones indicados nesta página ou enviar uma mensagem para dante@positivocontabil.com.br. Antes de publicar, confirme se esse e-mail é o canal institucional adequado para atendimento ao público.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q7">A cooperativa atua com energia renovável e telecomunicações?</button></h3><div id="q7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Esta página apresenta essas frentes conforme a descrição institucional fornecida para o projeto. A disponibilidade de serviços, áreas atendidas, modalidades de fornecimento e condições comerciais devem ser confirmadas diretamente com a cooperativa.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q8">A unidade de Lagoa Vermelha é matriz ou filial?</button></h3><div id="q8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Conforme os dados fornecidos, o CNPJ 08.323.274/0002-04 corresponde a uma filial. A matriz informada está registrada sob o CNPJ 08.323.274/0001-23, em Ibirubá, Rio Grande do Sul.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="contato">
+  <div class="container">
+    <div class="contact-panel reveal">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="eyebrow">Estamos à disposição</span>
+          <h2 class="mt-3 mb-3">Vamos conversar sobre desenvolvimento?</h2>
+          <p class="mb-0">Entre em contato para obter informações institucionais e orientações sobre os canais de atendimento da cooperativa.</p>
+        </div>
+        <div class="col-lg-5">
+          <a class="contact-link" href="tel:+555433245800"><i class="bi bi-telephone"></i><span>(54) 3324-5800</span></a>
+          <a class="contact-link" href="tel:+555433249326"><i class="bi bi-telephone"></i><span>(54) 3324-9326</span></a>
+          <a class="contact-link" href="tel:+555433245819"><i class="bi bi-telephone"></i><span>(54) 3324-5819</span></a>
+          <a class="contact-link" href="mailto:dante@positivocontabil.com.br"><i class="bi bi-envelope"></i><span>dante@positivocontabil.com.br</span></a>
+          <div class="contact-link"><i class="bi bi-geo-alt"></i><span>Fazenda do Posto, s/n — Lagoa Vermelha/RS · CEP 95300-000</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <a class="navbar-brand d-inline-flex align-items-center mb-3" href="#inicio"><span class="brand-mark"><i class="bi bi-lightning-charge-fill"></i></span>COPREL <span class="ms-2 fw-normal opacity-75">| Geração</span></a>
+        <p class="text-white-50" style="max-width:420px;line-height:1.8">Energia, geração renovável e conectividade como caminhos para aproximar pessoas e impulsionar o desenvolvimento das comunidades.</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="footer-title">Navegação</div>
+        <p><a href="#sobre">A cooperativa</a></p><p><a href="#atuacao">Nossa atuação</a></p><p><a href="#compromisso">Compromisso</a></p><p><a href="#faq">Perguntas frequentes</a></p>
+      </div>
+      <div class="col-6 col-lg-4">
+        <div class="footer-title">Informações legais</div>
+        <p><a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">Política de Privacidade</a></p>
+        <p><a href="#" data-bs-toggle="modal" data-bs-target="#cookieModal">Preferências de Cookies</a></p>
+        <p class="small text-white-50">CNPJ: 08.323.274/0002-04</p>
+        <p class="small text-white-50">Inscrição Estadual RS: 071/0061935</p>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© <span id="year"></span> Coprel Geração e Desenvolvimento. Todos os direitos reservados.</span>
+      <span>Conteúdo institucional. Imagens ilustrativas.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Política de Privacidade: revisar com jurídico/encarregado antes da publicação -->
+<div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyTitle" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-5" id="privacyTitle">Política de Privacidade</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button></div>
+    <div class="modal-body">
+      <p><strong>Última atualização: dezembro de 2026.</strong></p>
+      <p>Esta Política descreve, em caráter informativo, como o site institucional da Coprel Geração e Desenvolvimento poderá tratar dados pessoais durante a navegação. O texto deve ser validado e ajustado pela cooperativa antes da publicação, especialmente quanto aos serviços, ferramentas e fornecedores efetivamente utilizados.</p>
+      <h3 class="h6 fw-bold mt-4">1. Dados tratados</h3><p>O acesso às páginas pode gerar dados técnicos, como endereço IP, tipo de navegador, páginas visitadas, data e horário de acesso e identificadores de cookies. Se você entrar em contato por telefone ou e-mail, os dados que fornecer serão tratados para responder à solicitação.</p>
+      <h3 class="h6 fw-bold mt-4">2. Finalidades e bases legais</h3><p>Os dados poderão ser utilizados para disponibilizar o site, manter sua segurança, responder a contatos, compreender o uso das páginas e, quando aplicável, mensurar campanhas. O tratamento deverá observar as bases legais previstas na Lei nº 13.709/2018 (LGPD), conforme a finalidade concreta.</p>
+      <h3 class="h6 fw-bold mt-4">3. Cookies e tecnologias semelhantes</h3><p>Cookies essenciais podem ser utilizados para o funcionamento básico. Cookies analíticos e de publicidade somente devem ser ativados após a escolha do visitante quando o consentimento for necessário. É possível alterar a preferência pelo link “Preferências de Cookies” no rodapé.</p>
+      <h3 class="h6 fw-bold mt-4">4. Compartilhamento e retenção</h3><p>Dados poderão ser tratados por fornecedores de hospedagem, segurança, métricas ou publicidade, conforme contratos e configurações adotados. A retenção deve se limitar ao período necessário às finalidades e às obrigações legais aplicáveis.</p>
+      <h3 class="h6 fw-bold mt-4">5. Direitos do titular</h3><p>Nos termos da LGPD, o titular poderá solicitar confirmação do tratamento, acesso, correção, anonimização, bloqueio, eliminação quando cabível, portabilidade e informações sobre compartilhamento, além de revogar consentimento quando essa for a base legal.</p>
+      <h3 class="h6 fw-bold mt-4">6. Segurança e contato</h3><p>A cooperativa deverá adotar medidas técnicas e administrativas adequadas para proteger os dados. Para solicitações relacionadas à privacidade, utilize o canal institucional oficialmente designado pela cooperativa. <strong>Antes de publicar, inserir e validar o contato do encarregado/DPO e o procedimento de atendimento aos titulares.</strong></p>
+    </div>
+  </div></div>
+</div>
+
+<div class="modal fade" id="cookieModal" tabindex="-1" aria-labelledby="cookieTitle" aria-hidden="true">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-5" id="cookieTitle">Preferências de Cookies</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button></div>
+    <div class="modal-body">
+      <p>Escolha quais categorias opcionais deseja permitir. Cookies estritamente necessários permanecem ativos para o funcionamento básico do site.</p>
+      <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" role="switch" id="analyticsCookies"><label class="form-check-label" for="analyticsCookies">Cookies analíticos</label></div>
+      <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" role="switch" id="marketingCookies"><label class="form-check-label" for="marketingCookies">Cookies de publicidade e personalização</label></div>
+      <button class="btn btn-success" id="saveCookiePrefs">Salvar preferências</button>
+    </div>
+  </div></div>
+</div>
+
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de cookies">
+  <strong class="text-dark">Sua privacidade importa.</strong>
+  <p>Utilizamos cookies essenciais e, com sua autorização, cookies opcionais para análise e publicidade. Você pode alterar sua escolha a qualquer momento.</p>
+  <div class="d-flex flex-wrap gap-2">
+    <button class="btn btn-success" id="acceptAll">Aceitar todos</button>
+    <button class="btn btn-outline-success" id="rejectOptional">Rejeitar opcionais</button>
+    <button class="btn btn-light border" data-bs-toggle="modal" data-bs-target="#cookieModal">Personalizar</button>
+    <a class="small align-self-center ms-1" href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">Política de Privacidade</a>
+  </div>
+</div>
+
+<a class="floating-wa" href="tel:+555433245800" aria-label="Ligar para a cooperativa"><i class="bi bi-telephone-fill"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20), {passive:true});
+
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  const banner = document.getElementById('cookieBanner');
+  const analytics = document.getElementById('analyticsCookies');
+  const marketing = document.getElementById('marketingCookies');
+  const readPrefs = () => {
+    try { return JSON.parse(localStorage.getItem('coprelCookiePrefs') || 'null'); }
+    catch(e) { return null; }
+  };
+  const savePrefs = prefs => {
+    localStorage.setItem('coprelCookiePrefs', JSON.stringify({...prefs, savedAt:new Date().toISOString()}));
+    banner.style.display = 'none';
+    analytics.checked = !!prefs.analytics;
+    marketing.checked = !!prefs.marketing;
+  };
+  const existingPrefs = readPrefs();
+  if (!existingPrefs) banner.style.display = 'block';
+  else { analytics.checked = !!existingPrefs.analytics; marketing.checked = !!existingPrefs.marketing; }
+
+  document.getElementById('acceptAll').addEventListener('click', () => savePrefs({necessary:true,analytics:true,marketing:true}));
+  document.getElementById('rejectOptional').addEventListener('click', () => savePrefs({necessary:true,analytics:false,marketing:false}));
+  document.getElementById('saveCookiePrefs').addEventListener('click', () => {
+    savePrefs({necessary:true,analytics:analytics.checked,marketing:marketing.checked});
+    bootstrap.Modal.getInstance(document.getElementById('cookieModal'))?.hide();
+  });
+
+  // IMPORTANTE: este exemplo registra preferências, mas não bloqueia tags externas por si só.
+  // Instale Google tag/Analytics/Ads somente após integrar uma CMP/Consent Mode compatível
+  // e condicionar o carregamento/armazenamento às escolhas do usuário.
+</script>
+</body>
+</html>
